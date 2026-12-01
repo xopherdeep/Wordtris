@@ -1,0 +1,6 @@
+{
+  "name": "Word Tetris",
+  "description": "A hybrid puzzle game blending falling Tetris tetrominos with word puzzle letter clearing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
